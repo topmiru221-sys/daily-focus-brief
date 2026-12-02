@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-01T06:49:52.715388+08:00",
+  "generated_at": "2026-12-02T15:09:02.655302+08:00",
   "code": "4549",
   "name": "桓達",
   "market": "TPEx",
-  "record_count": 78,
+  "record_count": 79,
   "first_date": "2026-08-06",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-02",
   "candles": [
     {
       "date": "2026-08-06",
@@ -943,6 +943,18 @@
       "ma20": 83.64,
       "ma60": 92.27,
       "ma120": null
+    },
+    {
+      "date": "2026-12-02",
+      "open": 80.8,
+      "high": 81.5,
+      "low": 79.4,
+      "close": 80.5,
+      "volume": 78000.0,
+      "ma5": 79.5,
+      "ma20": 83.16,
+      "ma60": 91.9,
+      "ma120": null
     }
   ],
   "gaps": [
@@ -1194,14 +1206,38 @@
       "source": "pivot_cluster",
       "tests": 3,
       "held_tests": 2,
-      "last_test_bars_ago": 4,
-      "ma_overlap": [],
-      "distance_pct_abs": 3.72,
-      "strength_score": 85.6,
-      "evidence_count": 3,
+      "last_test_bars_ago": 5,
+      "ma_overlap": [
+        "MA20"
+      ],
+      "distance_pct_abs": 2.3,
+      "strength_score": 94.4,
+      "evidence_count": 4,
       "rank": 1,
       "display_label": "關鍵壓力",
-      "distance_pct": 3.72
+      "distance_pct": 2.3
+    },
+    {
+      "low": 91.04,
+      "high": 91.76,
+      "center": 91.4,
+      "touches": 1,
+      "last_date": "2026-10-27",
+      "last_index": 53,
+      "type": "resistance",
+      "source": "pivot_cluster",
+      "tests": 7,
+      "held_tests": 5,
+      "last_test_bars_ago": 19,
+      "ma_overlap": [
+        "MA60"
+      ],
+      "distance_pct_abs": 13.54,
+      "strength_score": 90,
+      "evidence_count": 4,
+      "rank": 2,
+      "display_label": "次要壓力",
+      "distance_pct": 13.54
     },
     {
       "low": 90.14,
@@ -1214,23 +1250,23 @@
       "source": "pivot_cluster",
       "tests": 7,
       "held_tests": 6,
-      "last_test_bars_ago": 13,
+      "last_test_bars_ago": 14,
       "ma_overlap": [],
-      "distance_pct_abs": 13.98,
+      "distance_pct_abs": 12.42,
       "strength_score": 84,
       "evidence_count": 3,
-      "rank": 2,
-      "display_label": "次要壓力",
-      "distance_pct": 13.98
+      "rank": 3,
+      "display_label": "觀察壓力",
+      "distance_pct": 12.42
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 82.64,
-      "high": 84.64,
-      "center": 83.64,
+      "low": 82.16,
+      "high": 84.16,
+      "center": 83.16,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
@@ -1244,33 +1280,33 @@
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 90.33,
-      "high": 95.75,
-      "center": 90.33,
+      "low": 89.81,
+      "high": 95.2,
+      "center": 89.81,
       "source": "ma20_extension/resistance"
     },
     {
       "kind": "invalidation",
       "label": "失效區",
-      "low": 65.05,
-      "high": 67.75,
-      "center": 67.41,
+      "low": 65.13,
+      "high": 67.83,
+      "center": 67.49,
       "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 83.64,
-      "high": 83.64,
-      "center": 83.64,
+      "low": 83.16,
+      "high": 83.16,
+      "center": 83.16,
       "source": "decision.target"
     },
     {
       "kind": "target",
       "label": "目標二",
-      "low": 92.27,
-      "high": 92.27,
-      "center": 92.27,
+      "low": 91.9,
+      "high": 91.9,
+      "center": 91.9,
       "source": "decision.target"
     }
   ],
@@ -1290,9 +1326,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
+    "label": "接近關鍵壓力，突破前不宜積極追價",
     "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1301,15 +1337,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 42.1,
+    "score": 43.8,
     "grade": "D",
     "card_label": "完整 Decision Card",
     "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": 67.41,
-    "target1": 83.64,
-    "target2": 92.27,
-    "risk_pct": 15.1,
-    "rr1": 0.35
+    "invalidation": 67.49,
+    "target1": 83.16,
+    "target2": 91.9,
+    "risk_pct": 16.16,
+    "rr1": 0.2
   }
 }
