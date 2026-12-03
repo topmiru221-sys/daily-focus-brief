@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-02T15:09:08.362992+08:00",
+  "generated_at": "2026-12-03T19:52:43.609390+08:00",
   "code": "6825",
   "name": "和暢科技",
   "market": "TPEx",
-  "record_count": 26,
+  "record_count": 27,
   "first_date": "2026-10-30",
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "candles": [
     {
       "date": "2026-10-30",
@@ -319,6 +319,18 @@
       "ma20": 19.33,
       "ma60": null,
       "ma120": null
+    },
+    {
+      "date": "2026-12-03",
+      "open": 18.1,
+      "high": 18.1,
+      "low": 17.6,
+      "close": 17.6,
+      "volume": 13000.0,
+      "ma5": 18.0,
+      "ma20": 19.12,
+      "ma60": null,
+      "ma120": null
     }
   ],
   "gaps": [
@@ -382,6 +394,23 @@
       "label": "下降支撐"
     },
     {
+      "role": "support",
+      "direction": "ascending",
+      "from": {
+        "index": 19,
+        "date": "2026-11-24",
+        "price": 15.5
+      },
+      "to": {
+        "index": 24,
+        "date": "2026-12-01",
+        "price": 16.7
+      },
+      "slope": 0.24,
+      "strength": 2,
+      "label": "上升支撐"
+    },
+    {
       "role": "resistance",
       "direction": "flat",
       "from": {
@@ -431,10 +460,68 @@
       "slope": -0.5167,
       "strength": 2,
       "label": "下降壓力"
+    },
+    {
+      "role": "resistance",
+      "direction": "descending",
+      "from": {
+        "index": 13,
+        "date": "2026-11-14",
+        "price": 21.7
+      },
+      "to": {
+        "index": 24,
+        "date": "2026-12-01",
+        "price": 19.45
+      },
+      "slope": -0.2045,
+      "strength": 2,
+      "label": "下降壓力"
     }
   ],
-  "support_zones": [],
+  "support_zones": [
+    {
+      "low": 16.62,
+      "high": 16.78,
+      "center": 16.7,
+      "touches": 1,
+      "last_date": "2026-12-01",
+      "last_index": 24,
+      "type": "support",
+      "source": "pivot_cluster",
+      "tests": 3,
+      "held_tests": 1,
+      "last_test_bars_ago": 2,
+      "ma_overlap": [],
+      "distance_pct_abs": 5.11,
+      "strength_score": 76.8,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "主要支撐",
+      "distance_pct": 5.39
+    }
+  ],
   "resistance_zones": [
+    {
+      "low": 19.37,
+      "high": 19.53,
+      "center": 19.45,
+      "touches": 1,
+      "last_date": "2026-12-01",
+      "last_index": 24,
+      "type": "resistance",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
+      "last_test_bars_ago": 2,
+      "ma_overlap": [],
+      "distance_pct_abs": 10.51,
+      "strength_score": 66,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "關鍵壓力",
+      "distance_pct": 10.51
+    },
     {
       "low": 19.82,
       "high": 19.98,
@@ -446,39 +533,39 @@
       "source": "pivot_cluster",
       "tests": 2,
       "held_tests": 1,
-      "last_test_bars_ago": 11,
+      "last_test_bars_ago": 12,
       "ma_overlap": [],
-      "distance_pct_abs": 10.56,
+      "distance_pct_abs": 13.07,
       "strength_score": 54,
       "evidence_count": 3,
-      "rank": 1,
-      "display_label": "關鍵壓力",
-      "distance_pct": 10.56
+      "rank": 2,
+      "display_label": "次要壓力",
+      "distance_pct": 13.07
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 19.1,
-      "high": 19.56,
-      "center": 19.33,
+      "low": 16.5,
+      "high": 16.9,
+      "center": 16.7,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
       "kind": "breakout",
       "label": "突破確認區",
-      "low": 19.98,
-      "high": 20.3,
-      "center": 19.98,
+      "low": 19.53,
+      "high": 19.84,
+      "center": 19.53,
       "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 20.88,
-      "high": 22.13,
-      "center": 20.88,
+      "low": 20.65,
+      "high": 21.89,
+      "center": 20.65,
       "source": "ma20_extension/resistance"
     }
   ],
@@ -498,9 +585,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
-    "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "label": "位置中性，等待更明確訊號",
+    "confidence": "low",
+    "reason": "目前不在高品質回測區或突破確認區。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
