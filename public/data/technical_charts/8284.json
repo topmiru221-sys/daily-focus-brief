@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-11T10:50:34.807144+08:00",
+  "generated_at": "2026-12-12T10:41:48.817373+08:00",
   "code": "8284",
   "name": "三竹",
   "market": "TPEx",
-  "record_count": 83,
+  "record_count": 84,
   "first_date": "2026-08-06",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-12",
   "candles": [
     {
       "date": "2026-08-06",
@@ -1003,6 +1003,18 @@
       "ma20": 63.92,
       "ma60": 66.48,
       "ma120": null
+    },
+    {
+      "date": "2026-12-12",
+      "open": 62.8,
+      "high": 63.0,
+      "low": 62.8,
+      "close": 63.0,
+      "volume": 10000.0,
+      "ma5": 63.0,
+      "ma20": 63.69,
+      "ma60": 66.42,
+      "ma120": null
     }
   ],
   "gaps": [
@@ -1251,9 +1263,9 @@
       "last_index": 77,
       "type": "support",
       "source": "pivot_cluster",
-      "tests": 6,
-      "held_tests": 5,
-      "last_test_bars_ago": 4,
+      "tests": 7,
+      "held_tests": 6,
+      "last_test_bars_ago": 2,
       "ma_overlap": [],
       "distance_pct_abs": 1.43,
       "strength_score": 105.1,
@@ -1275,7 +1287,7 @@
       "source": "pivot_cluster",
       "tests": 7,
       "held_tests": 6,
-      "last_test_bars_ago": 2,
+      "last_test_bars_ago": 3,
       "ma_overlap": [
         "MA20"
       ],
@@ -1297,7 +1309,7 @@
       "source": "pivot_cluster",
       "tests": 10,
       "held_tests": 7,
-      "last_test_bars_ago": 13,
+      "last_test_bars_ago": 14,
       "ma_overlap": [],
       "distance_pct_abs": 3.97,
       "strength_score": 94.1,
@@ -1317,7 +1329,7 @@
       "source": "pivot_cluster",
       "tests": 28,
       "held_tests": 22,
-      "last_test_bars_ago": 18,
+      "last_test_bars_ago": 19,
       "ma_overlap": [
         "MA60"
       ],
@@ -1329,7 +1341,56 @@
       "distance_pct": 6.19
     }
   ],
-  "decision_zones": [],
+  "decision_zones": [
+    {
+      "kind": "retest",
+      "label": "回測區",
+      "low": 61.35,
+      "high": 62.85,
+      "center": 62.1,
+      "source": "decision.trigger/validated_support/ma20"
+    },
+    {
+      "kind": "breakout",
+      "label": "突破確認區",
+      "low": 64.11,
+      "high": 65.14,
+      "center": 64.11,
+      "source": "validated_resistance/trigger"
+    },
+    {
+      "kind": "no_chase",
+      "label": "不追價區",
+      "low": 68.79,
+      "high": 72.91,
+      "center": 68.79,
+      "source": "ma20_extension/resistance"
+    },
+    {
+      "kind": "invalidation",
+      "label": "失效區",
+      "low": 55.72,
+      "high": 58.03,
+      "center": 57.74,
+      "source": "decision.invalidation"
+    },
+    {
+      "kind": "target",
+      "label": "目標一",
+      "low": 63.69,
+      "high": 63.69,
+      "center": 63.69,
+      "source": "decision.target"
+    },
+    {
+      "kind": "target",
+      "label": "目標二",
+      "low": 66.42,
+      "high": 66.42,
+      "center": 66.42,
+      "source": "decision.target"
+    }
+  ],
   "layer_defaults": {
     "candles": true,
     "volume": true,
@@ -1357,15 +1418,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": null,
-    "grade": null,
-    "card_label": null,
-    "action": null,
+    "score": 45.5,
+    "grade": "D",
+    "card_label": "完整 Decision Card",
+    "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": null,
-    "target1": null,
-    "target2": null,
-    "risk_pct": null,
-    "rr1": null
+    "invalidation": 57.74,
+    "target1": 63.69,
+    "target2": 66.42,
+    "risk_pct": 8.34,
+    "rr1": 0.13
   }
 }
