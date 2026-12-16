@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-16T12:32:33.676965+08:00",
+  "generated_at": "2026-12-17T03:35:32.205263+08:00",
   "code": "6986",
   "name": "和迅",
   "market": "TPEx",
-  "record_count": 125,
+  "record_count": 126,
   "first_date": "2026-06-26",
-  "last_date": "2026-12-16",
+  "last_date": "2026-12-17",
   "candles": [
     {
       "date": "2026-06-26",
@@ -1507,6 +1507,18 @@
       "ma20": 34.98,
       "ma60": 40.16,
       "ma120": 41.92
+    },
+    {
+      "date": "2026-12-17",
+      "open": 29.0,
+      "high": 30.0,
+      "low": 28.6,
+      "close": 29.95,
+      "volume": 18000.0,
+      "ma5": 30.36,
+      "ma20": 34.48,
+      "ma60": 39.93,
+      "ma120": 41.74
     }
   ],
   "gaps": [
@@ -1690,46 +1702,75 @@
     }
   ],
   "support_zones": [],
-  "resistance_zones": [],
+  "resistance_zones": [
+    {
+      "low": 29.97,
+      "high": 30.23,
+      "center": 30.1,
+      "touches": 1,
+      "last_date": "2026-12-09",
+      "last_index": 119,
+      "type": "resistance",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 0,
+      "last_test_bars_ago": 2,
+      "ma_overlap": [],
+      "distance_pct_abs": 0.5,
+      "strength_score": 71.0,
+      "evidence_count": 2,
+      "rank": 1,
+      "display_label": "關鍵壓力",
+      "distance_pct": 0.5
+    }
+  ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 34.56,
-      "high": 35.4,
-      "center": 34.98,
+      "low": 34.07,
+      "high": 34.89,
+      "center": 34.48,
       "source": "decision.trigger/validated_support/ma20"
+    },
+    {
+      "kind": "breakout",
+      "label": "突破確認區",
+      "low": 30.23,
+      "high": 30.71,
+      "center": 30.23,
+      "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 37.78,
-      "high": 40.05,
-      "center": 37.78,
+      "low": 37.24,
+      "high": 39.47,
+      "center": 37.24,
       "source": "ma20_extension/resistance"
     },
     {
       "kind": "invalidation",
       "label": "失效區",
-      "low": 26.98,
-      "high": 28.1,
-      "center": 27.96,
+      "low": 26.37,
+      "high": 27.47,
+      "center": 27.33,
       "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 34.98,
-      "high": 34.98,
-      "center": 34.98,
+      "low": 34.48,
+      "high": 34.48,
+      "center": 34.48,
       "source": "decision.target"
     },
     {
       "kind": "target",
       "label": "目標二",
-      "low": 40.16,
-      "high": 40.16,
-      "center": 40.16,
+      "low": 39.93,
+      "high": 39.93,
+      "center": 39.93,
       "source": "decision.target"
     }
   ],
@@ -1749,9 +1790,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
+    "label": "接近關鍵壓力，突破前不宜積極追價",
     "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1760,15 +1801,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 48.3,
+    "score": 45.6,
     "grade": "D",
     "card_label": "完整 Decision Card",
     "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": 27.96,
-    "target1": 34.98,
-    "target2": 40.16,
-    "risk_pct": 6.16,
-    "rr1": 2.82
+    "invalidation": 27.33,
+    "target1": 34.48,
+    "target2": 39.93,
+    "risk_pct": 8.75,
+    "rr1": 1.73
   }
 }
