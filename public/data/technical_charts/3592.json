@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-17T03:35:31.429517+08:00",
+  "generated_at": "2026-12-17T23:59:46.555840+08:00",
   "code": "3592",
   "name": "瑞鼎",
   "market": "TWSE",
@@ -1510,15 +1510,15 @@
     },
     {
       "date": "2026-12-17",
-      "open": 184.5,
-      "high": 184.5,
-      "low": 181.0,
-      "close": 181.0,
-      "volume": 94167.0,
-      "ma5": 184.1,
-      "ma20": 192.97,
-      "ma60": 220.23,
-      "ma120": 229.61
+      "open": 180.0,
+      "high": 185.0,
+      "low": 174.0,
+      "close": 185.0,
+      "volume": 255297.0,
+      "ma5": 184.9,
+      "ma20": 193.18,
+      "ma60": 220.3,
+      "ma120": 229.65
     }
   ],
   "gaps": [
@@ -1749,11 +1749,32 @@
       "label": "下降壓力"
     }
   ],
-  "support_zones": [],
+  "support_zones": [
+    {
+      "low": 181.67,
+      "high": 183.33,
+      "center": 182.5,
+      "touches": 2,
+      "last_date": "2026-11-25",
+      "last_index": 110,
+      "type": "support",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
+      "last_test_bars_ago": 15,
+      "ma_overlap": [],
+      "distance_pct_abs": 1.35,
+      "strength_score": 75.3,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "主要支撐",
+      "distance_pct": 1.37
+    }
+  ],
   "resistance_zones": [
     {
-      "low": 184.69,
-      "high": 186.31,
+      "low": 184.67,
+      "high": 186.33,
       "center": 185.5,
       "touches": 2,
       "last_date": "2026-12-09",
@@ -1764,16 +1785,16 @@
       "held_tests": 2,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 2.49,
-      "strength_score": 97.0,
+      "distance_pct_abs": 0.27,
+      "strength_score": 101.5,
       "evidence_count": 3,
       "rank": 1,
       "display_label": "關鍵壓力",
-      "distance_pct": 2.49
+      "distance_pct": 0.27
     },
     {
-      "low": 193.69,
-      "high": 195.31,
+      "low": 193.67,
+      "high": 195.33,
       "center": 194.5,
       "touches": 1,
       "last_date": "2026-12-11",
@@ -1786,12 +1807,12 @@
       "ma_overlap": [
         "MA20"
       ],
-      "distance_pct_abs": 7.46,
-      "strength_score": 99.1,
+      "distance_pct_abs": 5.14,
+      "strength_score": 103.7,
       "evidence_count": 4,
       "rank": 2,
       "display_label": "次要壓力",
-      "distance_pct": 7.46
+      "distance_pct": 5.14
     },
     {
       "low": 186.5,
@@ -1806,45 +1827,53 @@
       "held_tests": 8,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 4.14,
-      "strength_score": 93.7,
+      "distance_pct_abs": 1.89,
+      "strength_score": 98.2,
       "evidence_count": 3,
       "rank": 3,
       "display_label": "觀察壓力",
-      "distance_pct": 4.14
+      "distance_pct": 1.89
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 190.65,
-      "high": 195.29,
-      "center": 192.97,
+      "low": 180.31,
+      "high": 184.69,
+      "center": 182.5,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
       "kind": "breakout",
       "label": "突破確認區",
-      "low": 186.31,
-      "high": 189.29,
-      "center": 186.31,
+      "low": 186.33,
+      "high": 189.31,
+      "center": 186.33,
       "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 208.41,
-      "high": 220.91,
-      "center": 208.41,
+      "low": 208.63,
+      "high": 221.15,
+      "center": 208.63,
       "source": "ma20_extension/resistance"
+    },
+    {
+      "kind": "invalidation",
+      "label": "失效區",
+      "low": 164.24,
+      "high": 171.05,
+      "center": 170.2,
+      "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 192.97,
-      "high": 192.97,
-      "center": 192.97,
+      "low": 193.18,
+      "high": 193.18,
+      "center": 193.18,
       "source": "decision.target"
     },
     {
@@ -1883,15 +1912,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 43.6,
+    "score": 46.0,
     "grade": "D",
     "card_label": "完整 Decision Card",
-    "action": "等待資料完整",
+    "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": null,
-    "target1": 192.97,
+    "invalidation": 170.2,
+    "target1": 193.18,
     "target2": 210.0,
-    "risk_pct": null,
-    "rr1": null
+    "risk_pct": 8.0,
+    "rr1": 0.55
   }
 }

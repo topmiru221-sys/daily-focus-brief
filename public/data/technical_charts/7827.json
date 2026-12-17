@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-17T03:35:24.022265+08:00",
+  "generated_at": "2026-12-17T23:59:52.003703+08:00",
   "code": "7827",
   "name": "漢康-KY創",
   "market": "TWSE",
@@ -1510,15 +1510,15 @@
     },
     {
       "date": "2026-12-17",
-      "open": 85.0,
-      "high": 86.8,
-      "low": 81.5,
-      "close": 84.9,
-      "volume": 233172.0,
-      "ma5": 85.34,
-      "ma20": 84.95,
-      "ma60": 125.16,
-      "ma120": 140.84
+      "open": 82.5,
+      "high": 82.5,
+      "low": 77.9,
+      "close": 80.1,
+      "volume": 462248.0,
+      "ma5": 84.38,
+      "ma20": 84.7,
+      "ma60": 125.09,
+      "ma120": 140.8
     }
   ],
   "gaps": [
@@ -1749,60 +1749,68 @@
       "label": "上升壓力"
     }
   ],
-  "support_zones": [
+  "support_zones": [],
+  "resistance_zones": [
     {
-      "low": 79.82,
-      "high": 80.58,
+      "low": 79.84,
+      "high": 80.56,
       "center": 80.2,
       "touches": 1,
       "last_date": "2026-12-05",
       "last_index": 117,
-      "type": "support",
+      "type": "resistance",
       "source": "pivot_cluster",
       "tests": 9,
       "held_tests": 5,
       "last_test_bars_ago": 3,
       "ma_overlap": [],
-      "distance_pct_abs": 5.54,
-      "strength_score": 96.9,
+      "distance_pct_abs": 0.12,
+      "strength_score": 107.8,
       "evidence_count": 3,
       "rank": 1,
-      "display_label": "主要支撐",
-      "distance_pct": 5.86
+      "display_label": "關鍵壓力",
+      "distance_pct": 0.12
     }
   ],
-  "resistance_zones": [],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 79.24,
-      "high": 81.16,
-      "center": 80.2,
+      "low": 83.68,
+      "high": 85.72,
+      "center": 84.7,
       "source": "decision.trigger/validated_support/ma20"
+    },
+    {
+      "kind": "breakout",
+      "label": "突破確認區",
+      "low": 80.56,
+      "high": 81.85,
+      "center": 80.56,
+      "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 91.75,
-      "high": 97.25,
-      "center": 91.75,
+      "low": 91.48,
+      "high": 96.96,
+      "center": 91.48,
       "source": "ma20_extension/resistance"
     },
     {
       "kind": "invalidation",
       "label": "失效區",
-      "low": 52.29,
-      "high": 54.46,
-      "center": 54.19,
+      "low": 52.24,
+      "high": 54.4,
+      "center": 54.13,
       "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 84.95,
-      "high": 84.95,
-      "center": 84.95,
+      "low": 84.7,
+      "high": 84.7,
+      "center": 84.7,
       "source": "decision.target"
     },
     {
@@ -1830,9 +1838,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "位置中性，等待更明確訊號",
-    "confidence": "low",
-    "reason": "目前不在高品質回測區或突破確認區。"
+    "label": "接近關鍵壓力，突破前不宜積極追價",
+    "confidence": "medium",
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1841,15 +1849,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 44.5,
+    "score": 43.0,
     "grade": "D",
     "card_label": "完整 Decision Card",
     "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": 54.19,
-    "target1": 84.95,
+    "invalidation": 54.13,
+    "target1": 84.7,
     "target2": 121.5,
-    "risk_pct": 36.17,
-    "rr1": 0.0
+    "risk_pct": 32.42,
+    "rr1": 0.18
   }
 }

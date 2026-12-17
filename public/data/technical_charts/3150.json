@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-17T03:35:34.213401+08:00",
+  "generated_at": "2026-12-17T23:59:52.231906+08:00",
   "code": "3150",
   "name": "鈺寶-創",
   "market": "TWSE",
@@ -1510,15 +1510,15 @@
     },
     {
       "date": "2026-12-17",
-      "open": 10.35,
-      "high": 10.35,
-      "low": 10.0,
-      "close": 10.2,
-      "volume": 46199.0,
-      "ma5": 10.55,
-      "ma20": 11.38,
+      "open": 10.0,
+      "high": 10.05,
+      "low": 9.5,
+      "close": 9.9,
+      "volume": 54310.0,
+      "ma5": 10.49,
+      "ma20": 11.37,
       "ma60": 13.76,
-      "ma120": 15.46
+      "ma120": 15.45
     }
   ],
   "gaps": [
@@ -1757,32 +1757,31 @@
       "label": "水平壓力"
     }
   ],
-  "support_zones": [
+  "support_zones": [],
+  "resistance_zones": [
     {
-      "low": 10.05,
-      "high": 10.15,
+      "low": 10.06,
+      "high": 10.14,
       "center": 10.1,
       "touches": 2,
       "last_date": "2026-11-25",
       "last_index": 110,
-      "type": "support",
+      "type": "resistance",
       "source": "pivot_cluster",
       "tests": 3,
-      "held_tests": 3,
+      "held_tests": 0,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 0.98,
-      "strength_score": 97.0,
-      "evidence_count": 3,
+      "distance_pct_abs": 2.02,
+      "strength_score": 77.0,
+      "evidence_count": 2,
       "rank": 1,
-      "display_label": "主要支撐",
-      "distance_pct": 0.99
-    }
-  ],
-  "resistance_zones": [
+      "display_label": "關鍵壓力",
+      "distance_pct": 2.02
+    },
     {
-      "low": 10.7,
-      "high": 10.8,
+      "low": 10.71,
+      "high": 10.79,
       "center": 10.75,
       "touches": 1,
       "last_date": "2026-11-28",
@@ -1793,12 +1792,12 @@
       "held_tests": 2,
       "last_test_bars_ago": 3,
       "ma_overlap": [],
-      "distance_pct_abs": 5.39,
-      "strength_score": 91.2,
+      "distance_pct_abs": 8.59,
+      "strength_score": 84.8,
       "evidence_count": 3,
-      "rank": 1,
-      "display_label": "關鍵壓力",
-      "distance_pct": 5.39
+      "rank": 2,
+      "display_label": "次要壓力",
+      "distance_pct": 8.59
     },
     {
       "low": 10.35,
@@ -1813,53 +1812,53 @@
       "held_tests": 1,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 2.25,
-      "strength_score": 85.5,
+      "distance_pct_abs": 5.35,
+      "strength_score": 79.3,
       "evidence_count": 3,
-      "rank": 2,
-      "display_label": "次要壓力",
-      "distance_pct": 2.25
+      "rank": 3,
+      "display_label": "觀察壓力",
+      "distance_pct": 5.35
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 9.98,
-      "high": 10.22,
-      "center": 10.1,
+      "low": 11.23,
+      "high": 11.51,
+      "center": 11.37,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
       "kind": "breakout",
       "label": "突破確認區",
-      "low": 10.8,
-      "high": 10.97,
-      "center": 10.8,
+      "low": 10.14,
+      "high": 10.3,
+      "center": 10.14,
       "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 12.29,
-      "high": 13.03,
-      "center": 12.29,
+      "low": 12.28,
+      "high": 13.02,
+      "center": 12.28,
       "source": "ma20_extension/resistance"
     },
     {
       "kind": "invalidation",
       "label": "失效區",
-      "low": 9.37,
-      "high": 9.76,
-      "center": 9.71,
+      "low": 8.88,
+      "high": 9.25,
+      "center": 9.2,
       "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 11.38,
-      "high": 11.38,
-      "center": 11.38,
+      "low": 11.37,
+      "high": 11.37,
+      "center": 11.37,
       "source": "decision.target"
     },
     {
@@ -1887,9 +1886,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "位於回測區，可觀察止跌或量縮",
+    "label": "接近關鍵壓力，突破前不宜積極追價",
     "confidence": "medium",
-    "reason": "現價進入回測區，等待價格確認。"
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1898,15 +1897,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 49.6,
+    "score": 48.3,
     "grade": "D",
     "card_label": "完整 Decision Card",
     "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": 9.71,
-    "target1": 11.38,
+    "invalidation": 9.2,
+    "target1": 11.37,
     "target2": 13.1,
-    "risk_pct": 4.81,
-    "rr1": 2.4
+    "risk_pct": 7.11,
+    "rr1": 2.09
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-17T03:35:30.080757+08:00",
+  "generated_at": "2026-12-17T23:59:55.893779+08:00",
   "code": "5878",
   "name": "台名",
   "market": "TPEx",
@@ -946,13 +946,13 @@
     },
     {
       "date": "2026-12-17",
-      "open": 31.5,
-      "high": 31.5,
-      "low": 31.45,
-      "close": 31.45,
-      "volume": 6000.0,
-      "ma5": 31.97,
-      "ma20": 32.32,
+      "open": 31.45,
+      "high": 31.7,
+      "low": 31.0,
+      "close": 31.7,
+      "volume": 44000.0,
+      "ma5": 32.02,
+      "ma20": 32.34,
       "ma60": 35.48,
       "ma120": null
     }
@@ -1050,7 +1050,7 @@
       "date": "2026-12-17",
       "index": 78,
       "type": "down",
-      "low": 31.5,
+      "low": 31.7,
       "high": 32.0,
       "status": "unfilled"
     }
@@ -1193,7 +1193,28 @@
       "label": "下降壓力"
     }
   ],
-  "support_zones": [],
+  "support_zones": [
+    {
+      "low": 31.36,
+      "high": 31.64,
+      "center": 31.5,
+      "touches": 1,
+      "last_date": "2026-12-08",
+      "last_index": 73,
+      "type": "support",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
+      "last_test_bars_ago": 4,
+      "ma_overlap": [],
+      "distance_pct_abs": 0.63,
+      "strength_score": 82.7,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "主要支撐",
+      "distance_pct": 0.63
+    }
+  ],
   "resistance_zones": [
     {
       "low": 31.81,
@@ -1208,32 +1229,12 @@
       "held_tests": 4,
       "last_test_bars_ago": 6,
       "ma_overlap": [],
-      "distance_pct_abs": 1.59,
-      "strength_score": 104.8,
+      "distance_pct_abs": 0.79,
+      "strength_score": 106.4,
       "evidence_count": 3,
       "rank": 1,
       "display_label": "關鍵壓力",
-      "distance_pct": 1.59
-    },
-    {
-      "low": 31.5,
-      "high": 32.0,
-      "center": 31.75,
-      "touches": 1,
-      "last_date": "2026-12-17",
-      "last_index": 78,
-      "type": "resistance",
-      "source": "gap",
-      "tests": 7,
-      "held_tests": 3,
-      "last_test_bars_ago": 4,
-      "ma_overlap": [],
-      "distance_pct_abs": 0.95,
-      "strength_score": 100.1,
-      "evidence_count": 3,
-      "rank": 2,
-      "display_label": "次要壓力",
-      "distance_pct": 0.95
+      "distance_pct": 0.79
     },
     {
       "low": 32.0,
@@ -1248,21 +1249,41 @@
       "held_tests": 4,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 1.91,
-      "strength_score": 98.2,
+      "distance_pct_abs": 1.1,
+      "strength_score": 99.8,
+      "evidence_count": 3,
+      "rank": 2,
+      "display_label": "次要壓力",
+      "distance_pct": 1.1
+    },
+    {
+      "low": 32.73,
+      "high": 33.02,
+      "center": 32.88,
+      "touches": 2,
+      "last_date": "2026-12-11",
+      "last_index": 75,
+      "type": "resistance",
+      "source": "pivot_cluster",
+      "tests": 7,
+      "held_tests": 7,
+      "last_test_bars_ago": 3,
+      "ma_overlap": [],
+      "distance_pct_abs": 3.72,
+      "strength_score": 100.6,
       "evidence_count": 3,
       "rank": 3,
       "display_label": "觀察壓力",
-      "distance_pct": 1.91
+      "distance_pct": 3.72
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 31.93,
-      "high": 32.71,
-      "center": 32.32,
+      "low": 31.12,
+      "high": 31.88,
+      "center": 31.5,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
@@ -1276,17 +1297,25 @@
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 34.91,
-      "high": 37.0,
-      "center": 34.91,
+      "low": 34.93,
+      "high": 37.02,
+      "center": 34.93,
       "source": "ma20_extension/resistance"
+    },
+    {
+      "kind": "invalidation",
+      "label": "失效區",
+      "low": 29.7,
+      "high": 30.93,
+      "center": 30.78,
+      "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 32.32,
-      "high": 32.32,
-      "center": 32.32,
+      "low": 32.34,
+      "high": 32.34,
+      "center": 32.34,
       "source": "decision.target"
     },
     {
@@ -1314,9 +1343,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "接近關鍵壓力，突破前不宜積極追價",
+    "label": "位於回測區，可觀察止跌或量縮",
     "confidence": "medium",
-    "reason": "現價距有效壓力區低於 3%。"
+    "reason": "現價進入回測區，等待價格確認。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1325,15 +1354,15 @@
     "ma_only_disallowed": true
   },
   "decision_snapshot": {
-    "score": 46.3,
+    "score": 47.3,
     "grade": "D",
     "card_label": "完整 Decision Card",
-    "action": "等待資料完整",
+    "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": null,
-    "target1": 32.32,
+    "invalidation": 30.78,
+    "target1": 32.34,
     "target2": 34.7,
-    "risk_pct": null,
-    "rr1": null
+    "risk_pct": 2.89,
+    "rr1": 0.7
   }
 }
