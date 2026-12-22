@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-22T03:18:31.059169+08:00",
+  "generated_at": "2026-12-23T01:02:50.429513+08:00",
   "code": "6128",
   "name": "上福",
   "market": "TWSE",
-  "record_count": 92,
+  "record_count": 93,
   "first_date": "2026-08-06",
-  "last_date": "2026-12-22",
+  "last_date": "2026-12-23",
   "candles": [
     {
       "date": "2026-08-06",
@@ -1111,6 +1111,18 @@
       "ma20": 15.69,
       "ma60": 17.75,
       "ma120": null
+    },
+    {
+      "date": "2026-12-23",
+      "open": 15.0,
+      "high": 15.25,
+      "low": 15.0,
+      "close": 15.25,
+      "volume": 42553.0,
+      "ma5": 14.94,
+      "ma20": 15.61,
+      "ma60": 17.68,
+      "ma120": null
     }
   ],
   "gaps": [
@@ -1298,16 +1310,16 @@
       "source": "pivot_cluster",
       "tests": 7,
       "held_tests": 4,
-      "last_test_bars_ago": 6,
+      "last_test_bars_ago": 7,
       "ma_overlap": [
         "MA20"
       ],
-      "distance_pct_abs": 3.3,
-      "strength_score": 107.4,
+      "distance_pct_abs": 2.62,
+      "strength_score": 108.8,
       "evidence_count": 4,
       "rank": 1,
       "display_label": "關鍵壓力",
-      "distance_pct": 3.3
+      "distance_pct": 2.62
     },
     {
       "low": 15.45,
@@ -1320,14 +1332,16 @@
       "source": "gap",
       "tests": 6,
       "held_tests": 3,
-      "last_test_bars_ago": 4,
-      "ma_overlap": [],
-      "distance_pct_abs": 2.44,
-      "strength_score": 97.1,
-      "evidence_count": 3,
+      "last_test_bars_ago": 5,
+      "ma_overlap": [
+        "MA20"
+      ],
+      "distance_pct_abs": 1.77,
+      "strength_score": 104.5,
+      "evidence_count": 4,
       "rank": 2,
       "display_label": "次要壓力",
-      "distance_pct": 2.44
+      "distance_pct": 1.77
     },
     {
       "low": 15.83,
@@ -1340,23 +1354,23 @@
       "source": "pivot_cluster",
       "tests": 10,
       "held_tests": 9,
-      "last_test_bars_ago": 6,
+      "last_test_bars_ago": 7,
       "ma_overlap": [],
-      "distance_pct_abs": 4.95,
-      "strength_score": 98.1,
+      "distance_pct_abs": 4.26,
+      "strength_score": 99.5,
       "evidence_count": 3,
       "rank": 3,
       "display_label": "觀察壓力",
-      "distance_pct": 4.95
+      "distance_pct": 4.26
     }
   ],
   "decision_zones": [
     {
       "kind": "retest",
       "label": "回測區",
-      "low": 15.5,
-      "high": 15.88,
-      "center": 15.69,
+      "low": 15.42,
+      "high": 15.8,
+      "center": 15.61,
       "source": "decision.trigger/validated_support/ma20"
     },
     {
@@ -1370,33 +1384,33 @@
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 16.95,
-      "high": 17.96,
-      "center": 16.95,
+      "low": 16.86,
+      "high": 17.87,
+      "center": 16.86,
       "source": "ma20_extension/resistance"
     },
     {
       "kind": "invalidation",
       "label": "失效區",
       "low": 13.37,
-      "high": 13.92,
-      "center": 13.85,
+      "high": 13.93,
+      "center": 13.86,
       "source": "decision.invalidation"
     },
     {
       "kind": "target",
       "label": "目標一",
-      "low": 15.69,
-      "high": 15.69,
-      "center": 15.69,
+      "low": 15.61,
+      "high": 15.61,
+      "center": 15.61,
       "source": "decision.target"
     },
     {
       "kind": "target",
       "label": "目標二",
-      "low": 17.3,
-      "high": 17.3,
-      "center": 17.3,
+      "low": 16.95,
+      "high": 16.95,
+      "center": 16.95,
       "source": "decision.target"
     }
   ],
@@ -1416,9 +1430,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
+    "label": "接近關鍵壓力，突破前不宜積極追價",
     "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
@@ -1432,10 +1446,10 @@
     "card_label": "完整 Decision Card",
     "action": "觀察，暫不建立部位",
     "trigger": null,
-    "invalidation": 13.85,
-    "target1": 15.69,
-    "target2": 17.3,
-    "risk_pct": 8.56,
-    "rr1": 0.42
+    "invalidation": 13.86,
+    "target1": 15.61,
+    "target2": 16.95,
+    "risk_pct": 9.13,
+    "rr1": 0.26
   }
 }
