@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-29T04:16:12.842791+08:00",
+  "generated_at": "2026-12-30T01:30:24.653835+08:00",
   "code": "7901",
   "name": "大大寬頻",
   "market": "TWSE",
-  "record_count": 8,
+  "record_count": 9,
   "first_date": "2026-12-18",
-  "last_date": "2026-12-29",
+  "last_date": "2026-12-30",
   "candles": [
     {
       "date": "2026-12-18",
@@ -103,6 +103,18 @@
       "ma20": null,
       "ma60": null,
       "ma120": null
+    },
+    {
+      "date": "2026-12-30",
+      "open": 55.1,
+      "high": 55.1,
+      "low": 53.7,
+      "close": 54.8,
+      "volume": 53423.0,
+      "ma5": 54.8,
+      "ma20": null,
+      "ma60": null,
+      "ma120": null
     }
   ],
   "gaps": [],
@@ -119,17 +131,38 @@
       "source": "pivot_cluster",
       "tests": 2,
       "held_tests": 2,
-      "last_test_bars_ago": 5,
+      "last_test_bars_ago": 6,
       "ma_overlap": [],
-      "distance_pct_abs": 7.23,
-      "strength_score": 69.5,
+      "distance_pct_abs": 6.39,
+      "strength_score": 71.2,
       "evidence_count": 3,
       "rank": 1,
       "display_label": "主要支撐",
-      "distance_pct": 7.8
+      "distance_pct": 6.82
     }
   ],
-  "resistance_zones": [],
+  "resistance_zones": [
+    {
+      "low": 55.55,
+      "high": 56.05,
+      "center": 55.8,
+      "touches": 1,
+      "last_date": "2026-12-26",
+      "last_index": 6,
+      "type": "resistance",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
+      "last_test_bars_ago": 2,
+      "ma_overlap": [],
+      "distance_pct_abs": 1.82,
+      "strength_score": 80.4,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "關鍵壓力",
+      "distance_pct": 1.82
+    }
+  ],
   "decision_zones": [
     {
       "kind": "retest",
@@ -140,11 +173,19 @@
       "source": "decision.trigger/validated_support/ma20"
     },
     {
+      "kind": "breakout",
+      "label": "突破確認區",
+      "low": 56.05,
+      "high": 56.95,
+      "center": 56.05,
+      "source": "validated_resistance/trigger"
+    },
+    {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 59.72,
-      "high": 63.31,
-      "center": 59.72,
+      "low": 59.18,
+      "high": 62.74,
+      "center": 59.18,
       "source": "ma20_extension/resistance"
     }
   ],
@@ -164,9 +205,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "位置中性，等待更明確訊號",
-    "confidence": "low",
-    "reason": "目前不在高品質回測區或突破確認區。"
+    "label": "接近關鍵壓力，突破前不宜積極追價",
+    "confidence": "medium",
+    "reason": "現價距有效壓力區低於 3%。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
