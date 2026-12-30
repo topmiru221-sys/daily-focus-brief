@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-30T01:30:28.994848+08:00",
+  "generated_at": "2026-12-31T04:05:49.156382+08:00",
   "code": "7872",
   "name": "登豐",
   "market": "TPEx",
-  "record_count": 9,
+  "record_count": 10,
   "first_date": "2026-12-18",
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "candles": [
     {
       "date": "2026-12-18",
@@ -115,6 +115,18 @@
       "ma20": null,
       "ma60": null,
       "ma120": null
+    },
+    {
+      "date": "2026-12-31",
+      "open": 27.7,
+      "high": 29.7,
+      "low": 27.6,
+      "close": 29.5,
+      "volume": 164000.0,
+      "ma5": 28.29,
+      "ma20": null,
+      "ma60": null,
+      "ma120": null
     }
   ],
   "gaps": [
@@ -124,7 +136,7 @@
       "type": "down",
       "low": 28.65,
       "high": 28.75,
-      "status": "unfilled"
+      "status": "filled"
     }
   ],
   "trendlines": [
@@ -146,31 +158,32 @@
       "label": "下降壓力"
     }
   ],
-  "support_zones": [],
-  "resistance_zones": [
+  "support_zones": [
     {
-      "low": 28.65,
-      "high": 28.75,
-      "center": 28.7,
+      "low": 26.47,
+      "high": 26.73,
+      "center": 26.6,
       "touches": 1,
       "last_date": "2026-12-29",
       "last_index": 7,
-      "type": "resistance",
-      "source": "gap",
-      "tests": 5,
-      "held_tests": 3,
+      "type": "support",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
       "last_test_bars_ago": 2,
       "ma_overlap": [],
-      "distance_pct_abs": 4.55,
-      "strength_score": 92.9,
+      "distance_pct_abs": 9.83,
+      "strength_score": 66,
       "evidence_count": 3,
       "rank": 1,
-      "display_label": "關鍵壓力",
-      "distance_pct": 4.55
-    },
+      "display_label": "主要支撐",
+      "distance_pct": 10.9
+    }
+  ],
+  "resistance_zones": [
     {
-      "low": 30.68,
-      "high": 30.92,
+      "low": 30.67,
+      "high": 30.93,
       "center": 30.8,
       "touches": 1,
       "last_date": "2026-12-26",
@@ -179,31 +192,39 @@
       "source": "pivot_cluster",
       "tests": 6,
       "held_tests": 3,
-      "last_test_bars_ago": 2,
+      "last_test_bars_ago": 3,
       "ma_overlap": [],
-      "distance_pct_abs": 12.2,
-      "strength_score": 90,
+      "distance_pct_abs": 4.41,
+      "strength_score": 99.2,
       "evidence_count": 3,
-      "rank": 2,
-      "display_label": "次要壓力",
-      "distance_pct": 12.2
+      "rank": 1,
+      "display_label": "關鍵壓力",
+      "distance_pct": 4.41
     }
   ],
   "decision_zones": [
     {
+      "kind": "retest",
+      "label": "回測區",
+      "low": 26.28,
+      "high": 26.92,
+      "center": 26.6,
+      "source": "decision.trigger/validated_support/ma20"
+    },
+    {
       "kind": "breakout",
       "label": "突破確認區",
-      "low": 28.75,
-      "high": 29.21,
-      "center": 28.75,
+      "low": 30.93,
+      "high": 31.42,
+      "center": 30.93,
       "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 29.65,
-      "high": 31.42,
-      "center": 29.65,
+      "low": 31.86,
+      "high": 33.77,
+      "center": 31.86,
       "source": "ma20_extension/resistance"
     }
   ],
@@ -223,9 +244,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
-    "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "label": "位置中性，等待更明確訊號",
+    "confidence": "low",
+    "reason": "目前不在高品質回測區或突破確認區。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
