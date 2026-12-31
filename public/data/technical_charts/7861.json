@@ -1,12 +1,12 @@
 {
   "schema_version": "5.4.44.1-validated-zones",
-  "generated_at": "2026-12-31T04:05:40.953756+08:00",
+  "generated_at": "2027-01-01T01:27:54.103793+08:00",
   "code": "7861",
   "name": "貝爾威勒",
   "market": "TWSE",
-  "record_count": 11,
+  "record_count": 12,
   "first_date": "2026-12-18",
-  "last_date": "2026-12-31",
+  "last_date": "2027-01-01",
   "candles": [
     {
       "date": "2026-12-18",
@@ -139,15 +139,66 @@
       "ma20": null,
       "ma60": null,
       "ma120": null
+    },
+    {
+      "date": "2027-01-01",
+      "open": 434.0,
+      "high": 444.5,
+      "low": 421.0,
+      "close": 440.0,
+      "volume": 209065.0,
+      "ma5": 430.9,
+      "ma20": null,
+      "ma60": null,
+      "ma120": null
     }
   ],
   "gaps": [],
-  "trendlines": [],
-  "support_zones": [],
+  "trendlines": [
+    {
+      "role": "support",
+      "direction": "flat",
+      "from": {
+        "index": 7,
+        "date": "2026-12-28",
+        "price": 411.5
+      },
+      "to": {
+        "index": 9,
+        "date": "2026-12-30",
+        "price": 411.5
+      },
+      "slope": 0.0,
+      "strength": 2,
+      "label": "水平支撐"
+    }
+  ],
+  "support_zones": [
+    {
+      "low": 409.52,
+      "high": 413.48,
+      "center": 411.5,
+      "touches": 2,
+      "last_date": "2026-12-30",
+      "last_index": 9,
+      "type": "support",
+      "source": "pivot_cluster",
+      "tests": 2,
+      "held_tests": 2,
+      "last_test_bars_ago": 2,
+      "ma_overlap": [],
+      "distance_pct_abs": 6.48,
+      "strength_score": 71.0,
+      "evidence_count": 3,
+      "rank": 1,
+      "display_label": "主要支撐",
+      "distance_pct": 6.93
+    }
+  ],
   "resistance_zones": [
     {
-      "low": 468.04,
-      "high": 471.96,
+      "low": 468.02,
+      "high": 471.98,
       "center": 470.0,
       "touches": 1,
       "last_date": "2026-12-22",
@@ -156,31 +207,39 @@
       "source": "pivot_cluster",
       "tests": 2,
       "held_tests": 2,
-      "last_test_bars_ago": 8,
+      "last_test_bars_ago": 9,
       "ma_overlap": [],
-      "distance_pct_abs": 7.92,
-      "strength_score": 68.2,
+      "distance_pct_abs": 6.82,
+      "strength_score": 70.4,
       "evidence_count": 3,
       "rank": 1,
       "display_label": "關鍵壓力",
-      "distance_pct": 7.92
+      "distance_pct": 6.82
     }
   ],
   "decision_zones": [
     {
+      "kind": "retest",
+      "label": "回測區",
+      "low": 406.56,
+      "high": 416.44,
+      "center": 411.5,
+      "source": "decision.trigger/validated_support/ma20"
+    },
+    {
       "kind": "breakout",
       "label": "突破確認區",
-      "low": 471.96,
-      "high": 479.51,
-      "center": 471.96,
+      "low": 471.98,
+      "high": 479.53,
+      "center": 471.98,
       "source": "validated_resistance/trigger"
     },
     {
       "kind": "no_chase",
       "label": "不追價區",
-      "low": 470.34,
-      "high": 498.56,
-      "center": 470.34,
+      "low": 475.2,
+      "high": 503.71,
+      "center": 475.2,
       "source": "ma20_extension/resistance"
     }
   ],
@@ -200,9 +259,9 @@
     "targets": true
   },
   "entry_hint": {
-    "label": "近期無有效支撐，不宜硬找進場點",
-    "confidence": "medium",
-    "reason": "15% 範圍內沒有通過回測／結構驗證的支撐區。"
+    "label": "位置中性，等待更明確訊號",
+    "confidence": "low",
+    "reason": "目前不在高品質回測區或突破確認區。"
   },
   "zone_methodology": {
     "max_distance_pct": 15,
